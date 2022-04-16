@@ -1,4 +1,4 @@
 # List of SAF staff owned websites
-| URL        | Role As Staff |
-|------------|---------------|
-| [sean.codes](https://sean.codes) | CEO           |
+| URL        | Role As Staff | Name |
+|------------|---------------|------|
+| [seen.codes](https://seen.codes) | CEO           | Sean |
